@@ -1,2 +1,2 @@
 # All-oops-code
-All oops code
+All core java code
